@@ -1,5 +1,10 @@
-﻿git inittarget/
+﻿target/
 .idea/
 .vscode/
 *.log
 data/
+
+
+.tools/
+.runtime/
+java-upgrade/

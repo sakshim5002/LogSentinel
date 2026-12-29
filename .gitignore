@@ -1,0 +1,5 @@
+﻿git inittarget/
+.idea/
+.vscode/
+*.log
+data/

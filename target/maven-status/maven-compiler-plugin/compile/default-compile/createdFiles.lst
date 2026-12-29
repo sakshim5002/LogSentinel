@@ -1,0 +1,16 @@
+com\logsentinel\model\LogLevel.class
+com\logsentinel\api\JacksonJsonMapper.class
+com\logsentinel\metrics\IngestionMetrics.class
+com\logsentinel\persistence\Database.class
+com\logsentinel\config\AppConfig.class
+com\logsentinel\ingestion\LogWatcher.class
+com\logsentinel\api\ApiServer.class
+com\logsentinel\simulator\LogSimulator.class
+com\logsentinel\alert\ConsoleAlertObserver.class
+com\logsentinel\alert\AlertEngine.class
+com\logsentinel\alert\AlertObserver.class
+com\logsentinel\ingestion\LogProcessor.class
+com\logsentinel\model\Alert.class
+com\logsentinel\model\LogEvent.class
+com\logsentinel\LogSentinelApplication.class
+com\logsentinel\parser\LogParser.class
